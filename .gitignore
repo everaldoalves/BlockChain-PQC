@@ -1,0 +1,6 @@
+cat <<EOF > .gitignore
+*.class
+*.so
+hs_err_pid*.log
+core.*
+EOF
